@@ -1,0 +1,34 @@
+.nav-btn {
+  color: #475569;
+}
+
+.nav-btn:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.nav-btn.active {
+  background-color:s #f0fdfa;
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.badge-safe {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.badge-soon {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badge-expired {
+  background-color: #ffe4e6;
+  color: #9f1239;
+}
+
+.badge-disposed {
+  background-color: #e2e8f0;
+  color: #475569;
+}
